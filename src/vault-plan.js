@@ -2008,4 +2008,61 @@ export const VAULT_PLAN = [
     { t: 12.25, e: 12 + 50/60, label: "🎤 INTERVIEW — Williams + Challinor (12:20)", cat: "Revision", note: "Join 12:17. Physics + maths." },
     { t: 13, e: 14, label: "Full debrief → Interview Problems Compiled", cat: "Revision", note: "Every question, every hint, while it's fresh." },
   ]},
+
+  // ── 1 Dec, planning chat: Dan sent a screenshot of Fri 11 Dec — lessons under a dozen micro-blocks.
+  // "Make it so this doesn't happen again. When adding stuff also make sure you're taking stuff away…
+  // simplify it and include the main actual activities." Every day 1–11 Dec is rebuilt with
+  // `replace: true` (clears all earlier unedited wp-/iv- blocks) and only the main activities;
+  // set-up, warm-ups, meals, travel and wind-downs go into notes, not blocks. Fri 11 drops school.
+  { key: "wp2-2026-12-01", kind: "plan", date: "2026-12-01", replace: true, blocks: [
+    { t: 14 + 20/60, e: 14 + 50/60, label: "📋 Queens' admin: attendance form + guidance", cat: "Revision", note: "Attendance form deadline 09:00 Fri 4: do it today. Read Guidance + Candidate Checklist. Email school: absent Fri 11." },
+    { t: 15, e: 17.5, label: "Library: daily hour (SHM + orbits) + homework", cat: "Revision", note: "Fermi aloud → 2 unseen problems × 20 min, recorded, narrated, writing while talking → 3-min playback. No AI for the attempt. Then homework." },
+  ]},
+  { key: "wp2-2026-12-02", kind: "plan", date: "2026-12-02", replace: true, blocks: [
+    { t: 15.75, e: 17.25, label: "Gym B — legs light", cat: "Gym" },
+    { t: 18.5, e: 19.25, label: "🎤 Mock — Blue Ed (Tom Wade), full dress", cat: "Revision", note: "From 18:15: drill the Zoom whiteboard (pen, erase, move), then set up the real room, ID, paper. Afterwards: debrief every question, and ask Tom to make Mon 7's mock chemistry-flavoured." },
+  ]},
+  { key: "wp2-2026-12-03", kind: "plan", date: "2026-12-03", replace: true, blocks: [
+    { t: 7.5, e: 8.5, label: "Swim 1 km", cat: "Sport" },
+    { t: 10.25, e: 11 + 10/60, label: "P2 study: daily hour on the mock's gaps", cat: "Revision", note: "Fermi aloud → 2 unseen problems × 20 min, recorded, narrated, writing while talking → 3-min playback. No AI for the attempt." },
+    { t: 14 + 40/60, e: 17, label: "Library: Chemistry Primer topic + homework", cat: "Revision", note: "One primer topic out loud for the 09:35 chemistry panel (energy, equilibrium, rates, gases, isotopes, mass spec), then homework." },
+  ]},
+  { key: "wp2-2026-12-04", kind: "plan", date: "2026-12-04", replace: true, blocks: [
+    { t: 10, e: 11, label: "P2 study: daily hour (estimation + PS)", cat: "Revision", note: "Attendance form deadline is 09:00 today: confirm it's sent. Fermi aloud → 2 unseen problems × 20 min, recorded, narrated, writing while talking → 3-min playback. No AI for the attempt." },
+    { t: 14.75, e: 15 + 35/60, label: "Gym skills (no legs)", cat: "Gym" },
+    { t: 15.75, e: 16.5, label: "Pool + sauna", cat: "Sport" },
+    { t: 17, e: 17.5, label: "Chemistry Primer: one topic, out loud", cat: "Revision" },
+  ]},
+  { key: "wp2-2026-12-05", kind: "plan", date: "2026-12-05", replace: true, blocks: [
+    { t: 10, e: 10.75, label: "🎤 Weekend mock, full setup", cat: "Revision", note: "Claude as interviewer with hints, or 2 recorded problems back to back, in the interview room, whiteboard on." },
+    { t: 11, e: 12, label: "Draft both topic lists + Chemistry Primer topic", cat: "Revision", note: "3 topics for 09:35 (chemistry panel), 3 for 12:20 (physics/maths). Submit by Sun 6." },
+  ]},
+  { key: "wp2-2026-12-06", kind: "plan", date: "2026-12-06", replace: true, blocks: [
+    { t: 9.25, e: 11.75, label: "Football match", cat: "Sport", note: "Assumed: meet 09:15, KO 10:00. Unconfirmed." },
+    { t: 13, e: 14, label: "📝 SUBMIT both Queens' topic boxes + daily hour", cat: "Revision", note: "Each box saves separately; they lock Wed 9. Then one daily-hour problem pair." },
+    { t: 14, e: 15, label: "A-level homework", cat: "Revision" },
+  ]},
+  { key: "wp2-2026-12-07", kind: "plan", date: "2026-12-07", replace: true, blocks: [
+    { t: 9, e: 10, label: "P1 study: daily hour", cat: "Revision", note: "Week B Monday. Fermi aloud → 2 unseen problems × 20 min, recorded, narrated, writing while talking → 3-min playback. No AI for the attempt." },
+    { t: 14.75, e: 16, label: "Gym A (upper)", cat: "Gym", note: "Out at 14:20 (P5 free). Check the Queens' page for the Zoom links today." },
+    { t: 18.5, e: 19.25, label: "🎤 Mock — Blue Ed (Tom Wade), chemistry-flavoured", cat: "Revision", note: "Rehearsal for the 09:35 panel. Whiteboard on, real setup. Debrief afterwards." },
+  ]},
+  { key: "wp2-2026-12-08", kind: "plan", date: "2026-12-08", replace: true, blocks: [
+    { t: 14.5, e: 15.5, label: "Library: daily hour", cat: "Revision", note: "Out at 14:20. Fermi aloud → 2 unseen problems × 20 min, recorded, narrated, writing while talking → 3-min playback. No AI for the attempt." },
+    { t: 16, e: 16.75, label: "🎤 FULL MOCK (T−3), exact setup", cat: "Revision", note: "At home: real room, device, whiteboard, ID. Debrief straight after." },
+  ]},
+  { key: "wp2-2026-12-09", kind: "plan", date: "2026-12-09", replace: true, blocks: [
+    { t: 15.75, e: 17, label: "Gym B — light", cat: "Gym", note: "Last gym before Friday. Keep it easy." },
+    { t: 17.25, e: 18, label: "T−2: easy problems + re-read statement and topics", cat: "Revision", note: "Topic boxes locked this morning. Nothing new." },
+  ]},
+  { key: "wp2-2026-12-10", kind: "plan", date: "2026-12-10", replace: true, blocks: [
+    { t: 7.5, e: 8.5, label: "Swim 1 km (easy)", cat: "Sport" },
+    { t: 16, e: 17, label: "T−1: two easy problems + kit check", cat: "Revision", note: "Zoom links, whiteboard, ID, paper + pen, clothes out." },
+    { t: 22, e: 22.5, label: "Lights out 22:30", cat: "Other", note: "Up 06:30 tomorrow." },
+  ]},
+  { key: "wp2-2026-12-11", kind: "plan", date: "2026-12-11", replace: true, noSchool: true, blocks: [
+    { t: 9.5, e: 10 + 5/60, label: "🎤 INTERVIEW 1 — Hendry + Jones (09:35)", cat: "Revision", note: "No school today. One easy problem out loud at 08:30; set up by 09:15 (ID, whiteboard, paper + pen, water, Zoom); join 09:32. Chemistry-flavoured panel. Clarify, narrate, write while talking, take every hint out loud. 10-min written notes after, then food and a walk." },
+    { t: 12.25, e: 12 + 50/60, label: "🎤 INTERVIEW 2 — Williams + Challinor (12:20)", cat: "Revision", note: "Physics + maths. One easy problem at 11:30, set up again at 12:00, join 12:17." },
+    { t: 13, e: 14, label: "Debrief → Interview Problems Compiled", cat: "Revision", note: "Every question and every hint, while it's fresh." },
+  ]},
 ];

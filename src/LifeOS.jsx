@@ -241,8 +241,10 @@ function applyEntry(e){
       writeLS("dayTypes:v2",next); return;
     }
     case "weekAnchor": writeLS("weekAnchorA:v1", e.monday); return;
-    case "dayType-set": {                 // a day already opened under the wrong format (2 Nov: A/B was a week out)
-      const d=readLS("day:"+e.date,null); if(!d || d.stub) return;   // unopened days pick it up from the anchor
+    case "dayType-set": {                 // re-format a day (2 Nov: A/B was a week out). 1 Dec: works on
+      let d=readLS("day:"+e.date,null);    // unopened days too — the stub remembers the format to load
+      if(!d || d.stub){ d=d||{ ...blankDay(e.date), stub:true }; writeLS("day:"+e.date,{ ...d, forceType:e.type });
+        const idx=readLS("index:days",[]); if(!idx.includes(e.date)) writeLS("index:days",[...idx,e.date]); return; }
       writeLS("day:"+e.date, swapDayType(d, readLS("dayTypes:v2",SEED_DAYTYPES), e.type)); return;
     }
     case "habitLog": {                    // the daily check-in: Dan's account of a day's habits
@@ -321,6 +323,12 @@ function applyEntry(e){
       let d=readLS("day:"+e.date,null);
       if(!d){ d={ ...blankDay(e.date), stub:true };
         const idx=readLS("index:days",[]); if(!idx.includes(e.date)) writeLS("index:days",[...idx,e.date]); }
+      // Dan, 1 Dec: "when adding stuff also make sure you're taking stuff away." `replace: true` clears
+      // every earlier vault-planned block on this day that he hasn't touched (any chat's, any key)
+      // before adding, so a re-plan can never stack on top of the old one. `noSchool: true` also
+      // drops the day's lessons (interview day, trip, illness). His own and edited blocks always stay.
+      if(e.replace) d={ ...d, blocks:(d.blocks||[]).filter(b=>!(b.seed && b.sig===sigOf(b))) };
+      if(e.noSchool){ if(d.stub) d={ ...d, forceType:"blank" }; else d=swapDayType(d, readLS("dayTypes:v2",SEED_DAYTYPES), "blank"); }
       const blocks=d.blocks||[];
       const add=(e.blocks||[]).filter(b=>b&&b.label&&!blocks.some(x=>sameText(x.label||"",b.label)&&Math.abs((x.t||0)-b.t)<0.01))
         .map((b,i)=>({ id:Date.now()+i+Math.floor(Math.random()*1000), done:false, t:b.t, e:b.e, label:b.label,
@@ -396,7 +404,7 @@ const cloneBlocks = (blocks)=> blocks.map((b,i)=>({ id:Date.now()+i, done:false,
 // label + start, never anything the vault seeded) are swapped for the new format's. The Sunday
 // plan, check-in workouts and anything Dan added himself stay where they are.
 function swapDayType(d, types, newId){
-  const old=types[d.dayTypeId], nu=types[newId]; if(!nu) return d;
+  const old=types[d.dayTypeId], nu=types[newId] || (newId==="blank"?{ blocks:[] }:null); if(!nu) return d;
   const fromOld=(b)=> !b.seed && !!old && (old.blocks||[]).some(o=>sameText(o.label||"",b.label||"") && Math.abs(o.t-b.t)<0.01);
   return { ...d, dayTypeId:newId, blocks:[...cloneBlocks(nu.blocks||[]), ...(d.blocks||[]).filter(b=>!fromOld(b))] };
 }
@@ -415,9 +423,10 @@ function materialiseDay(date, stored, { dayTypes, hols, weekMap, weekMapB, weekA
     // touched. `away` days keep their timetable (he can be away on a school day).
     const offSchool = kindsAt(date,hols).includes("off");
     const map = weekIsB(date, weekAnchorA) ? weekMapB : weekMap;
-    const typeId = offSchool ? "blank" : (map[dayNameOf(date)] || "blank");
+    const typeId = d.forceType || (offSchool ? "blank" : (map[dayNameOf(date)] || "blank"));
     d.dayTypeId = typeId;
-    d.blocks = [...(offSchool ? [] : cloneBlocks((dayTypes[typeId]?.blocks)||[])), ...(d.blocks||[])]; // keep vault blocks on a stub
+    d.blocks = [...((offSchool&&!d.forceType) ? [] : cloneBlocks((dayTypes[typeId]?.blocks)||[])), ...(d.blocks||[])]; // keep vault blocks on a stub
+    delete d.forceType;
   } else d = { ...d };
   // migrate older saved days lacking new fields
   if(!d.reps) d.reps = { target:dayOfYear(date), done:false };
