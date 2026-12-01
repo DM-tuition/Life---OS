@@ -2065,4 +2065,16 @@ export const VAULT_PLAN = [
     { t: 12.25, e: 12 + 50/60, label: "🎤 INTERVIEW 2 — Williams + Challinor (12:20)", cat: "Revision", note: "Physics + maths. One easy problem at 11:30, set up again at 12:00, join 12:17." },
     { t: 13, e: 14, label: "Debrief → Interview Problems Compiled", cat: "Revision", note: "Every question and every hint, while it's fresh." },
   ]},
+  // 1 Dec, Dan's five musts (mocks · A-level solid · PS complete · depth areas · well spoken): Six Easy
+  // Pieces one chapter a night (the PS hole), plus depth-topic blocks. Add-only (no replace), so they sit on top of the wp2- re-plan; nothing here repeats a wp2 block.
+  { key: "iv2-2026-12-02", kind: "plan", date: "2026-12-02", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 1" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." } ]},
+  { key: "iv2-2026-12-03", kind: "plan", date: "2026-12-03", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 2" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." },
+    { t: 20, e: 20.75, label: "Depth area 1: build the 10-min explanation", cat: "Revision", note: "Higgs/Z analysis is the front-runner. From memory, out loud, recorded; then answer 3 follow-ups you'd ask. 2-min spoken summary at the end." } ]},
+  { key: "iv2-2026-12-04", kind: "plan", date: "2026-12-04", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 3" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." } ]},
+  { key: "iv2-2026-12-05", kind: "plan", date: "2026-12-05", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 4" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." },
+    { t: 15, e: 15.75, label: "Depth area 2: build the 10-min explanation", cat: "Revision", note: "Mass spec / accelerators / antimatter, whichever you pick. Same drill: from memory, recorded, 3 follow-ups, 2-min summary." } ]},
+  { key: "iv2-2026-12-06", kind: "plan", date: "2026-12-06", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 5" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." } ]},
+  { key: "iv2-2026-12-07", kind: "plan", date: "2026-12-07", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 6" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." } ]},
+  { key: "iv2-2026-12-09", kind: "plan", date: "2026-12-09", blocks: [
+    { t: 18, e: 18.5, label: "Both depth areas: 5-min versions, out loud", cat: "Revision" } ]},
 ];
