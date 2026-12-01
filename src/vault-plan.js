@@ -2077,4 +2077,20 @@ export const VAULT_PLAN = [
   { key: "iv2-2026-12-07", kind: "plan", date: "2026-12-07", blocks: [ { t: 21, e: 21 + 40/60, label: "Six Easy Pieces: chapter 6" , cat: "Revision", note: "Named in your statement and still unread. One chapter a night; 2-sentence spoken summary after." } ]},
   { key: "iv2-2026-12-09", kind: "plan", date: "2026-12-09", blocks: [
     { t: 18, e: 18.5, label: "Both depth areas: 5-min versions, out loud", cat: "Revision" } ]},
+  // 1 Dec: Dan won't read Six Easy Pieces cover to cover ("very basic… you could easily teach me").
+  // Chapter-a-night blocks retracted; replaced by one taught crib + statement drills (claim → spoken answer → why-chain).
+  { key: "rm-iv2-sep-2026-12-02", kind: "plan-remove", date: "2026-12-02", target: "iv2-2026-12-02", labels: ["Six Easy Pieces: chapter 1"] },
+  { key: "rm-iv2-sep-2026-12-03", kind: "plan-remove", date: "2026-12-03", target: "iv2-2026-12-03", labels: ["Six Easy Pieces: chapter 2"] },
+  { key: "rm-iv2-sep-2026-12-04", kind: "plan-remove", date: "2026-12-04", target: "iv2-2026-12-04", labels: ["Six Easy Pieces: chapter 3"] },
+  { key: "rm-iv2-sep-2026-12-05", kind: "plan-remove", date: "2026-12-05", target: "iv2-2026-12-05", labels: ["Six Easy Pieces: chapter 4"] },
+  { key: "rm-iv2-sep-2026-12-06", kind: "plan-remove", date: "2026-12-06", target: "iv2-2026-12-06", labels: ["Six Easy Pieces: chapter 5"] },
+  { key: "rm-iv2-sep-2026-12-07", kind: "plan-remove", date: "2026-12-07", target: "iv2-2026-12-07", labels: ["Six Easy Pieces: chapter 6"] },
+  { key: "iv3-2026-12-02", kind: "plan", date: "2026-12-02", blocks: [
+    { t: 21, e: 21 + 40/60, label: "Six Easy Pieces crib with Claude (ch 1 + ch 6 properly)", cat: "Revision", note: "Ch 1 Atoms in motion + ch 6 Quantum behaviour are the ones your statement leans on; 2–5 at one line each. End with your own 2-min take, out loud." } ]},
+  { key: "iv3-2026-12-04", kind: "plan", date: "2026-12-04", blocks: [
+    { t: 21, e: 21 + 40/60, label: "Statement drill 1: uncertainty, superposition, antimatter", cat: "Revision", note: "Each claim: 60-sec spoken answer, recorded. Then Claude asks 'why?' until you hit your edge; practise saying where your understanding stops." } ]},
+  { key: "iv3-2026-12-06", kind: "plan", date: "2026-12-06", blocks: [
+    { t: 21, e: 21 + 40/60, label: "Statement drill 2: mass spec, Gauss, accelerators (derive them)", cat: "Revision", note: "On the whiteboard: r = mv/qB and the velocity selector; Gauss for sphere/line/plane; why synchrotrons and superconducting magnets." } ]},
+  { key: "iv3-2026-12-08", kind: "plan", date: "2026-12-08", blocks: [
+    { t: 20, e: 20 + 40/60, label: "Statement grilling: every line, why-chains (Claude)", cat: "Revision", note: "Whole UCAS + MCA statement, line by line. MIT lectures and the Geneva MOOC included: know one thing you learned from each." } ]},
 ];
