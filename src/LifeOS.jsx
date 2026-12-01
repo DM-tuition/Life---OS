@@ -689,7 +689,33 @@ const ICON_PATHS = {
 const TabIcon = ({ k,on })=> <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={on?2.2:1.8} strokeLinecap="round" strokeLinejoin="round"><path d={ICON_PATHS[k]||ICON_PATHS.more}/></svg>;
 
 // ============ APP ============
+// Dan, 1 Dec: "still hasn't changed!!!" — the fix was deployed, but a home-screen web app on
+// iPhone/iPad resumes the copy it already had in memory, so new vault-plan entries (which only
+// apply on start-up) never arrived. Whenever the app comes back to the foreground (and every
+// 10 min while open) it asks the server which build is live; if it's newer, it reloads itself.
+// Never mid-gesture: only on return to the app, or while it has been idle for a minute.
+function useAutoUpdate(){
+  useEffect(()=>{
+    const mine=[...document.scripts].map(s=>s.src).find(u=>/\/assets\/index-[\w-]+\.js/.test(u||""));
+    if(!mine) return;                                  // dev server: nothing to compare
+    const cur=mine.match(/index-[\w-]+\.js/)[0];
+    let lastInput=Date.now(); const touch=()=>{ lastInput=Date.now(); };
+    const check=async(force)=>{ try{
+        const r=await fetch("/?v="+Date.now(),{ cache:"no-store" }); const html=await r.text();
+        const live=(html.match(/index-[\w-]+\.js/)||[])[0];
+        if(live && live!==cur && (force || Date.now()-lastInput>60000)) location.reload();
+      }catch{} };
+    const onVis=()=>{ if(document.visibilityState==="visible") check(true); };
+    document.addEventListener("visibilitychange",onVis); window.addEventListener("pageshow",onVis);
+    window.addEventListener("pointerdown",touch,true); window.addEventListener("keydown",touch,true);
+    const id=setInterval(()=>check(false),10*60*1000);
+    return ()=>{ clearInterval(id); document.removeEventListener("visibilitychange",onVis); window.removeEventListener("pageshow",onVis);
+      window.removeEventListener("pointerdown",touch,true); window.removeEventListener("keydown",touch,true); };
+  },[]);
+}
+
 export default function LifeOS(){
+  useAutoUpdate();
   const [tab,setTabRaw] = useState(()=>{ try{ const t=localStorage.getItem("lifeos:lastTab"); return ["week","journal","finance"].includes(t)||!t ? "today" : t; }catch{ return "today"; } });
   const setTab = (t)=>{ setTabRaw(t); try{ localStorage.setItem("lifeos:lastTab", t); }catch{} };
   const [date,setDate] = useState(todayISO());
