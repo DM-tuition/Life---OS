@@ -2174,4 +2174,9 @@ export const VAULT_PLAN = [
     { t: 16, e: 17, label: "T−1: kit check + 2 easy problems", cat: "Revision", note: "Zoom links + passcodes + admissions number on paper; ID, A4, felt tip, water; clothes out; tell family the times + no streaming; note on the door." },
     { t: 22, e: 22.5, label: "Lights out 22:30", cat: "Other", note: "Up 06:30 tomorrow." },
   ]},
+  // 1 Dec: swap mock with Zach Smith done; alumni question log to be secured tomorrow (replaces the stale 22 Nov to-do).
+  { key: "ev-mock-zach-1dec", kind: "event", date: "2026-12-01", text: "🎤 Swap mock with Zach Smith (~1h20) ✓" },
+  { key: "rm-td-school-question-log", kind: "todo-remove", target: "td-school-question-log" },
+  { key: "td-alumni-question-log", kind: "todo", due: "2026-12-02", star: true, list: "small",
+    text: "Secure the school's alumni/past interview question log (Mr Squire) and start practising from it" },
 ];
