@@ -1953,4 +1953,59 @@ export const VAULT_PLAN = [
     text: "Tell school you're absent Fri 11 Dec (Cambridge interviews 09:35 + 12:20)" },
   { key: "td-zoom-links-check", kind: "todo", due: "2026-12-07", list: "small",
     text: "Check the Queens' personal page for the Zoom joining links (again Thu 10)" },
+  // 1 Dec: interview prep onto the TIMELINE (Dan: "visually plotted, not just a to-do list; don't double it up").
+  // Days already planned (1–6 Dec) get ADD-ONLY "iv-" entries; no block here repeats one already shipped
+  // (Wed's mock, set-up and debrief stay as wp-2026-12-02 shipped them). 7–11 Dec had no plan yet.
+  // Sunday planner (6 Dec): the 7–11 Dec interview blocks are already on the timeline under iv- keys; add around them, don't repeat them.
+  { key: "iv-2026-12-01", kind: "plan", date: "2026-12-01", blocks: [
+    { t: 14 + 20/60, e: 14 + 40/60, label: "📋 Queens' admin: attendance form · Guidance + Checklist · email school re Fri 11", cat: "Revision", note: "Attendance form deadline 09:00 Fri 4 — do it now. Guidance + Candidate Checklist are the blue links on the personal page. Tell school you're absent Fri 11 Dec." },
+  ]},
+  { key: "iv-2026-12-02", kind: "plan", date: "2026-12-02", blocks: [
+    { t: 18, e: 18.25, label: "Zoom whiteboard drill: pen · erase · move", cat: "Revision", note: "Queens' asked for this specifically. Then use the whiteboard in tonight's mock." },
+    { t: 19.25, e: 19.5, label: "Ask Tom: make Mon 7 mock chemistry-flavoured", cat: "Other", note: "Your 09:35 panel is a chemist (Jones) + chemical oceanographer (Hendry): data, graphs, chemistry they explain." },
+  ]},
+  { key: "iv-2026-12-03", kind: "plan", date: "2026-12-03", blocks: [
+    { t: 17, e: 17 + 20/60, label: "Chemistry Primer: one topic, out loud", cat: "Revision", note: "For the 09:35 panel. Physics lens: energy, equilibrium, rates, gases, isotopes, mass spec." },
+  ]},
+  { key: "iv-2026-12-04", kind: "plan", date: "2026-12-04", blocks: [
+    { t: 8 + 50/60, e: 9, label: "📋 Attendance form deadline 09:00 — confirm it's sent", cat: "Other" },
+    { t: 17, e: 17 + 20/60, label: "Chemistry Primer: one topic, out loud", cat: "Revision" },
+  ]},
+  { key: "iv-2026-12-05", kind: "plan", date: "2026-12-05", blocks: [
+    { t: 13, e: 13.5, label: "📝 Draft both topic lists (3 for 09:35, 3 for 12:20)", cat: "Revision", note: "Ideas: 09:35 mass spec, seismic waves; 12:20 Higgs/Z analysis, accelerators, antimatter. Your call." },
+    { t: 13.5, e: 13 + 50/60, label: "Chemistry Primer: one topic, out loud", cat: "Revision" },
+  ]},
+  { key: "iv-2026-12-06", kind: "plan", date: "2026-12-06", blocks: [
+    { t: 12.75, e: 13.25, label: "📝 SUBMIT both Queens' topic boxes + Save changes", cat: "Revision", note: "Each box saves separately. Locks Wed 9 (09:35 / 12:20); no amendments after." },
+  ]},
+  { key: "iv-2026-12-07", kind: "plan", date: "2026-12-07", blocks: [
+    { t: 16, e: 16 + 10/60, label: "Check Queens' page for Zoom links", cat: "Other" },
+    { t: 18.25, e: 18.5, label: "Set up: room, ID, whiteboard, paper + pen", cat: "Revision" },
+    { t: 18.5, e: 19.25, label: "🎤 Mock — Blue Ed (Tom Wade), chemistry-flavoured", cat: "Revision", note: "Rehearsal for the 09:35 panel. Whiteboard on." },
+    { t: 19.5, e: 20, label: "Debrief the mock", cat: "Revision", note: "Every question, where you went silent, what the hint was → Interview Problems Compiled." },
+  ]},
+  { key: "iv-2026-12-08", kind: "plan", date: "2026-12-08", blocks: [
+    { t: 16, e: 16.75, label: "🎤 FULL MOCK (T−3), exact setup", cat: "Revision", note: "Real room, device, whiteboard, ID. If a free period sits near 09:35, do it then instead." },
+    { t: 16.75, e: 17, label: "Debrief the mock", cat: "Revision" },
+  ]},
+  { key: "iv-2026-12-09", kind: "plan", date: "2026-12-09", blocks: [
+    { t: 16, e: 17, label: "T−2: easy problems only · re-read statement + your 6 topics", cat: "Revision", note: "Topic boxes locked this morning. No new material." },
+  ]},
+  { key: "iv-2026-12-10", kind: "plan", date: "2026-12-10", blocks: [
+    { t: 16, e: 16.5, label: "T−1: two easy problems, out loud", cat: "Revision" },
+    { t: 16.5, e: 17, label: "Kit check: Zoom links · whiteboard · ID · paper + pen · clothes", cat: "Revision" },
+    { t: 21.5, e: 22.5, label: "Night routine → lights out 22:30", cat: "Other", note: "Up 06:30 tomorrow." },
+  ]},
+  { key: "iv-2026-12-11", kind: "plan", date: "2026-12-11", blocks: [
+    { t: 6.5, e: 7.5, label: "Up 06:30 · shower · breakfast (NO SCHOOL)", cat: "Other", note: "Lessons under this are a timetable artefact — you're at home all day." },
+    { t: 8.5, e: 8.75, label: "Warm-up: one easy problem out loud", cat: "Revision" },
+    { t: 9.25, e: 9.5, label: "Set up: ID, paper + pen, water, Zoom open", cat: "Revision" },
+    { t: 9.5, e: 10 + 5/60, label: "🎤 INTERVIEW — Hendry + Jones (09:35)", cat: "Revision", note: "Join 09:32. Chemistry-flavoured. Clarify, narrate, write while talking, take every hint out loud." },
+    { t: 10 + 5/60, e: 10.25, label: "10-min written debrief", cat: "Revision", note: "Questions + where you stalled. Then no post-mortem." },
+    { t: 10.25, e: 11.25, label: "Food · walk · water", cat: "Other" },
+    { t: 11.5, e: 11 + 50/60, label: "One easy problem out loud", cat: "Revision" },
+    { t: 12, e: 12.25, label: "Set up again", cat: "Revision" },
+    { t: 12.25, e: 12 + 50/60, label: "🎤 INTERVIEW — Williams + Challinor (12:20)", cat: "Revision", note: "Join 12:17. Physics + maths." },
+    { t: 13, e: 14, label: "Full debrief → Interview Problems Compiled", cat: "Revision", note: "Every question, every hint, while it's fresh." },
+  ]},
 ];
