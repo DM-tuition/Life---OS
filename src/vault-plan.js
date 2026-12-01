@@ -2093,4 +2093,13 @@ export const VAULT_PLAN = [
     { t: 21, e: 21 + 40/60, label: "Statement drill 2: mass spec, Gauss, accelerators (derive them)", cat: "Revision", note: "On the whiteboard: r = mv/qB and the velocity selector; Gauss for sphere/line/plane; why synchrotrons and superconducting magnets." } ]},
   { key: "iv3-2026-12-08", kind: "plan", date: "2026-12-08", blocks: [
     { t: 20, e: 20 + 40/60, label: "Statement grilling: every line, why-chains (Claude)", cat: "Revision", note: "Whole UCAS + MCA statement, line by line. MIT lectures and the Geneva MOOC included: know one thing you learned from each." } ]},
+  // 1 Dec: new items from Queens' Guidance + Checklist (Oxbridge-Prep → Interview Checklist). Existing ID and tech-run to-dos not repeated.
+  { key: "td-iv-a4-felttip", kind: "todo", due: "2026-12-02", list: "small",
+    text: "Interview kit: plain white A4 (several sheets) + a NEW thick black felt tip / marker" },
+  { key: "td-iv-paper-backup", kind: "todo", due: "2026-12-05", list: "small",
+    text: "Practise the paper backup: hold working up to the camera (readable?) + photograph and upload a page" },
+  { key: "td-iv-family-wifi", kind: "todo", due: "2026-12-10", list: "small",
+    text: "Tell family Fri 11 times (09:15–10:15, 12:00–13:00): nobody streams on the Wi-Fi; note on the door" },
+  { key: "td-iv-links-on-paper", kind: "todo", due: "2026-12-10", list: "small",
+    text: "Write Zoom links + passcodes and Queens' admissions number (01223 335600) on paper" },
 ];
