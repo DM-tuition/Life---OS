@@ -2181,4 +2181,14 @@ export const VAULT_PLAN = [
     text: "Secure the school's alumni/past interview question log (Mr Squire) and start practising from it" },
   // 2 Dec: Queens' Interview Attendance Form submitted (Dan's response PDF): attending, whiteboard read, Transparency observer agreed.
   { key: "dn-td-queens-attendance", kind: "todo-done", target: "td-queens-attendance" },
+  // 2 Dec: Dan booked a maths mock with his maths teacher, Fri 4 lunch. Fri 4 re-planned in full.
+  { key: "wp4-2026-12-04", kind: "plan", date: "2026-12-04", replace: true, blocks: [
+    { t: 10, e: 11, label: "P2: 2 unseen problems", cat: "Revision", note: "Unseen, out loud, on the Zoom whiteboard, recorded. Score /14 (restate · draw · principle · simple case · narrate · check · hints). Log the longest silence." },
+    { t: 12.3333, e: 13.3333, label: "🎤 Mock — maths teacher (maths), lunch", cat: "Revision", note: "Whiteboard on if you can. Brief them: hints only after ~30 s stuck, keep asking why. Score /14 after; send the questions to the chat." },
+    { t: 14.75, e: 15.5833, label: "Gym skills (no legs)", cat: "Gym" },
+    { t: 16, e: 17.75, label: "Fields patch (gravity + electric) → problems", cat: "Revision", note: "Patch 45 min (field lines, potential, inverse-square, Gauss), then 2 problems out loud." },
+    { t: 18, e: 18.75, label: "Chemistry refresh 3: rates + acids/bases", cat: "Revision", note: "Collision theory, Arrhenius idea, Maxwell–Boltzmann; pH, strong vs weak." },
+    { t: 21, e: 21.6667, label: "Statement drill 1: uncertainty · superposition · antimatter", cat: "Revision", note: "60-sec spoken answer per claim, recorded; then Claude asks 'why?' until you hit your edge." },
+  ]},
+  { key: "ev-mock-mathsteacher-4dec", kind: "event", date: "2026-12-04", text: "🎤 Mock interview — maths teacher (maths), lunch 12:20–13:20" },
 ];
