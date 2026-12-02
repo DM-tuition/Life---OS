@@ -2179,4 +2179,6 @@ export const VAULT_PLAN = [
   { key: "rm-td-school-question-log", kind: "todo-remove", target: "td-school-question-log" },
   { key: "td-alumni-question-log", kind: "todo", due: "2026-12-02", star: true, list: "small",
     text: "Secure the school's alumni/past interview question log (Mr Squire) and start practising from it" },
+  // 2 Dec: Queens' Interview Attendance Form submitted (Dan's response PDF): attending, whiteboard read, Transparency observer agreed.
+  { key: "dn-td-queens-attendance", kind: "todo-done", target: "td-queens-attendance" },
 ];
