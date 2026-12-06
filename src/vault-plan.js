@@ -2191,4 +2191,14 @@ export const VAULT_PLAN = [
     { t: 21, e: 21.6667, label: "Statement drill 1: uncertainty · superposition · antimatter", cat: "Revision", note: "60-sec spoken answer per claim, recorded; then Claude asks 'why?' until you hit your edge." },
   ]},
   { key: "ev-mock-mathsteacher-4dec", kind: "event", date: "2026-12-04", text: "🎤 Mock interview — maths teacher (maths), lunch 12:20–13:20" },
+
+  // ── Sunday planner, 6 Dec: week of Mon 7 Dec (Week B). 7–10 Dec stand as wp3 (1 Dec, replace) and
+  // Fri 11 as wp2 (interviews, no school). Only the post-interview weekend is new. Main activities only.
+  { key: "wp-2026-12-12", kind: "plan", date: "2026-12-12", replace: true, blocks: [
+    { t: 11, e: 12, label: "Gym skills (moved from Fri)", cat: "Gym", note: "Friday was interview day. Up by 08:30 still counts. The rest of the day is genuinely off." },
+  ]},
+  { key: "wp-2026-12-13", kind: "plan", date: "2026-12-13", replace: true, blocks: [
+    { t: 9.25, e: 11.75, label: "Football match", cat: "Sport", note: "Assumed: meet 09:15, KO 10:00. Unconfirmed." },
+    { t: 14, e: 15, label: "Stay warm: 3 problems out loud", cat: "Revision", note: "Winter Pool can mean a second interview in early January. 3 a week until decisions (late Jan); otherwise A-levels and the Y13 mocks (19 Jan) take over." },
+  ]},
 ];
