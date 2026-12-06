@@ -2201,4 +2201,22 @@ export const VAULT_PLAN = [
     { t: 9.25, e: 11.75, label: "Football match", cat: "Sport", note: "Assumed: meet 09:15, KO 10:00. Unconfirmed." },
     { t: 14, e: 15, label: "Stay warm: 3 problems out loud", cat: "Revision", note: "Winter Pool can mean a second interview in early January. 3 a week until decisions (late Jan); otherwise A-levels and the Y13 mocks (19 Jan) take over." },
   ]},
+  // 6 Dec: weekend lost (Dan at his dad's). Mon 7 + Tue 8 re-planned: topics decided + submitted Mon; weekend content folded in. Wed 9 / Thu 10 taper unchanged.
+  { key: "wp4-2026-12-07", kind: "plan", date: "2026-12-07", replace: true, blocks: [
+    { t: 9, e: 10, label: "P1: 2 Fermi + 2 unseen problems", cat: "Revision", note: "Unseen, out loud, on the Zoom whiteboard. Open with 2 Fermi questions (define → chain → numbers with reasons → powers of 10 → sanity check). Score /14, log the longest silence. Check the Queens' page for the Zoom links." },
+    { t: 14.5, e: 15.5, label: "📝 Decide + SUBMIT both topic boxes", cat: "Revision", note: "Shortlist on the Interview Plan page. 5-min test per topic: can you talk for 5 min and solve a problem on it? Save changes under EACH box; reload to check. Locks Wed 9." },
+    { t: 15.75, e: 16.75, label: "Gym A (upper), shorter", cat: "Gym", note: "~60 min." },
+    { t: 17, e: 18, label: "Mechanics + graphs/data problems", cat: "Revision", note: "Two mechanics (the weekend marathon list: Clavis 19, 10, 15) + one 'what is this graph?'. Unseen, out loud, on the Zoom whiteboard. Open with 2 Fermi questions (define → chain → numbers with reasons → powers of 10 → sanity check). Score /14, log the longest silence." },
+    { t: 18.5, e: 19.25, label: "🎤 Mock — Blue Ed (Tom Wade), chemistry-flavoured", cat: "Revision", note: "Real setup, whiteboard on. Score /14." },
+    { t: 19.5, e: 20.25, label: "Redo the mock's worst question + log it", cat: "Revision", note: "Send the questions to the planning chat." },
+  ]},
+  { key: "wp4-2026-12-08", kind: "plan", date: "2026-12-08", replace: true, blocks: [
+    { t: 10, e: 11, label: "P2: 2 Fermi + 2 unseen problems", cat: "Revision", note: "Unseen, out loud, on the Zoom whiteboard. Open with 2 Fermi questions (define → chain → numbers with reasons → powers of 10 → sanity check). Score /14, log the longest silence." },
+    { t: 14.5, e: 15.75, label: "Your topics: 5-min versions + derivations", cat: "Revision", note: "Whichever 6 you submitted: say each for 5 min, then derive the core result on the whiteboard (e.g. r = mv/qB, Gauss for a sphere, invariant mass)." },
+    { t: 16, e: 16.75, label: "🎤 FULL MOCK (T−3), exact setup", cat: "Revision", note: "At home: room, iPad, whiteboard, ID. Score /14." },
+    { t: 17, e: 18, label: "Redo + A-level homework", cat: "Revision" },
+    { t: 20, e: 20.6667, label: "Statement grilling: every line (Claude)", cat: "Revision", note: "UCAS + MCA statements line by line, why-chains." },
+  ]},
+  { key: "td-queens-topics-mon", kind: "todo", due: "2026-12-07", star: true, list: "small", text: "Decide + submit both Queens' topic boxes (Save under EACH box) — locks Wed 9 09:35 / 12:20" },
+  { key: "rm-td-queens-topics", kind: "todo-remove", target: "td-queens-topics" },
 ];
