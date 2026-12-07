@@ -2225,4 +2225,13 @@ export const VAULT_PLAN = [
   { key: "ev-halfday-9dec", kind: "event", date: "2026-12-09", text: "Half day: skip P4 Econ · ⚽ school football match (time tbc) — play safe, interview Fri" },
   { key: "td-thu-10-off-decide", kind: "todo", due: "2026-12-09", star: true, list: "small",
     text: "Decide Thu 10 off (rest + 2 easy problems + kit check); tell school/econ teacher about P4 Mon–Wed" },
+  // 7 Dec evening: topics settled in chat (charged particles · Higgs/Z · special relativity; Gauss kept as PS line). Project understanding is the gap → Higgs rebuild block Tue.
+  { key: "wp5-2026-12-08", kind: "plan", date: "2026-12-08", replace: true, blocks: [
+    { t: 10, e: 11, label: "P2: 2 Fermi + 2 unseen problems", cat: "Revision", note: "Unseen, out loud, on the Zoom whiteboard. Score /14, log the longest silence." },
+    { t: 14.5, e: 15.75, label: "Topics: relativity + charged particles, 5-min versions", cat: "Revision", note: "Say each for 5 min, then one quick problem: γ at 0.6c and 0.8c; muon from both frames; simultaneity on a train; r = mv/qB; v = E/B; mass-spec isotopes." },
+    { t: 16, e: 16.75, label: "🎤 FULL MOCK (T−3), exact setup", cat: "Revision", note: "At home: room, iPad, whiteboard, ID. Score /14." },
+    { t: 17, e: 18, label: "Redo + A-level homework", cat: "Revision" },
+    { t: 18.25, e: 19.75, label: "🔬 Higgs project rebuild, step by step (Claude)", cat: "Revision", note: "Walk higgs_4l.py top to bottom: data → cuts and why each → Z1/Z2 pairing → invariant mass → histogram → MC comparison → s/√b. Finish by drawing the pipeline from memory." },
+    { t: 20, e: 20.6667, label: "Statement grilling: every line (Claude)", cat: "Revision", note: "UCAS + MCA statements line by line, why-chains. Higgs = the 2-min version from Statement Defence B9." },
+  ]},
 ];
