@@ -2219,4 +2219,10 @@ export const VAULT_PLAN = [
   ]},
   { key: "td-queens-topics-mon", kind: "todo", due: "2026-12-07", star: true, list: "small", text: "Decide + submit both Queens' topic boxes (Save under EACH box) — locks Wed 9 09:35 / 12:20" },
   { key: "rm-td-queens-topics", kind: "todo-remove", target: "td-queens-topics" },
+  // 7 Dec (Dan): skipping P4 Economics Mon–Wed = half days; school football Wed 9; Thu 10 maybe off; Fri 11 interviews (no school).
+  { key: "ev-halfday-7dec", kind: "event", date: "2026-12-07", text: "Half day: leave after P3 (skip P4 Econ) → interview prep" },
+  { key: "ev-halfday-8dec", kind: "event", date: "2026-12-08", text: "Half day: leave after P3 (skip P4 Econ) → interview prep" },
+  { key: "ev-halfday-9dec", kind: "event", date: "2026-12-09", text: "Half day: skip P4 Econ · ⚽ school football match (time tbc) — play safe, interview Fri" },
+  { key: "td-thu-10-off-decide", kind: "todo", due: "2026-12-09", star: true, list: "small",
+    text: "Decide Thu 10 off (rest + 2 easy problems + kit check); tell school/econ teacher about P4 Mon–Wed" },
 ];
