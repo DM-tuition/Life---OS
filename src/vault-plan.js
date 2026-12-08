@@ -2234,4 +2234,7 @@ export const VAULT_PLAN = [
     { t: 18.25, e: 19.75, label: "🔬 Higgs project rebuild, step by step (Claude)", cat: "Revision", note: "Walk higgs_4l.py top to bottom: data → cuts and why each → Z1/Z2 pairing → invariant mass → histogram → MC comparison → s/√b. Finish by drawing the pipeline from memory." },
     { t: 20, e: 20.6667, label: "Statement grilling: every line (Claude)", cat: "Revision", note: "UCAS + MCA statements line by line, why-chains. Higgs = the 2-min version from Statement Defence B9." },
   ]},
+  // 8 Dec: friends' interviews ended with "any questions?" + a personality question.
+  { key: "td-iv-questions-for-them", kind: "todo", due: "2026-12-10", list: "small", text: "Interview: 2 real questions to ask the panel at the end (15 min)" },
+  { key: "td-iv-about-you", kind: "todo", due: "2026-12-10", list: "small", text: "Interview: 1-min 'about you' answer (DM Tuition, ADS, why Queens') (15 min)" },
 ];
