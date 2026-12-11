@@ -2237,4 +2237,39 @@ export const VAULT_PLAN = [
   // 8 Dec: friends' interviews ended with "any questions?" + a personality question.
   { key: "td-iv-questions-for-them", kind: "todo", due: "2026-12-10", list: "small", text: "Interview: 2 real questions to ask the panel at the end (15 min)" },
   { key: "td-iv-about-you", kind: "todo", due: "2026-12-10", list: "small", text: "Interview: 1-min 'about you' answer (DM Tuition, ADS, why Queens') (15 min)" },
+
+  // --- appended 2026-12-11 · Y13 mock exams (school letter + FINAL pupil timetable, Mrs Howell, 11 Dec).
+  // Study leave 19–29 Jan: in school only for exams. Dan's papers: Ec1, Physics, FM1, Maths, FM2, Ec2.
+  // Every weekday gets a noSchool plan (no lessons); exam days carry the exam block.
+  { key: "ev-y13-study-leave-2027", kind: "event", date: "2027-01-19", text: "📚 Study leave 19–29 Jan: in school only for your exams" },
+  { key: "ev-mock-2027-01-19-economics1", kind: "event", date: "2027-01-19", text: "📝 13:20 Economics 1 mock exam (15:20) · Coleman Hall" },
+  { key: "mx-2027-01-19", kind: "plan", date: "2027-01-19", replace: true, noSchool: true, blocks: [
+    { t: 13.333333333333334, e: 15.333333333333334, label: "📝 Economics 1 mock exam", cat: "School", note: "Coleman Hall. Be outside the room by 13:10. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+  ]},
+  { key: "mx-2027-01-20", kind: "plan", date: "2027-01-20", replace: true, noSchool: true, blocks: [
+  ]},
+  { key: "mx-2027-01-21", kind: "plan", date: "2027-01-21", replace: true, noSchool: true, blocks: [
+  ]},
+  { key: "ev-mock-2027-01-22-physics", kind: "event", date: "2027-01-22", text: "📝 09:00 Physics mock exam (11:15) · Coleman Hall" },
+  { key: "ev-mock-2027-01-22-furthermaths1", kind: "event", date: "2027-01-22", text: "📝 13:20 Further Maths 1 mock exam (14:50) · Coleman Hall" },
+  { key: "mx-2027-01-22", kind: "plan", date: "2027-01-22", replace: true, noSchool: true, blocks: [
+    { t: 9, e: 11.25, label: "📝 Physics mock exam", cat: "School", note: "Coleman Hall. Be outside the room by 08:45. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+    { t: 13.333333333333334, e: 14.833333333333334, label: "📝 Further Maths 1 mock exam", cat: "School", note: "Coleman Hall. Be outside the room by 13:10. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+  ]},
+  { key: "ev-mock-2027-01-25-maths", kind: "event", date: "2027-01-25", text: "📝 09:00 Maths mock exam (11:00) · Coleman Hall or Old Library" },
+  { key: "mx-2027-01-25", kind: "plan", date: "2027-01-25", replace: true, noSchool: true, blocks: [
+    { t: 9, e: 11, label: "📝 Maths mock exam", cat: "School", note: "Coleman Hall or Old Library (check the notice board in Reception). Be outside the room by 08:45. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+  ]},
+  { key: "ev-mock-2027-01-26-furthermaths2", kind: "event", date: "2027-01-26", text: "📝 13:20 Further Maths 2 mock exam (14:50) · Coleman Hall" },
+  { key: "mx-2027-01-26", kind: "plan", date: "2027-01-26", replace: true, noSchool: true, blocks: [
+    { t: 13.333333333333334, e: 14.833333333333334, label: "📝 Further Maths 2 mock exam", cat: "School", note: "Coleman Hall. Be outside the room by 13:10. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+  ]},
+  { key: "mx-2027-01-27", kind: "plan", date: "2027-01-27", replace: true, noSchool: true, blocks: [
+  ]},
+  { key: "ev-mock-2027-01-28-economics2", kind: "event", date: "2027-01-28", text: "📝 09:25 Economics 2 mock exam (11:25) · Coleman Hall or N1" },
+  { key: "mx-2027-01-28", kind: "plan", date: "2027-01-28", replace: true, noSchool: true, blocks: [
+    { t: 9.416666666666666, e: 11.416666666666666, label: "📝 Economics 2 mock exam", cat: "School", note: "Coleman Hall or N1 (check the notice board). Be outside the room by 09:10. Black pens + spares, pencils, calculator charged and in exam mode, all in a clear case. Water in a clear bottle, label off. NO watch (the Garmin stays home or in your bag), no phone. School attire." },
+  ]},
+  { key: "mx-2027-01-29", kind: "plan", date: "2027-01-29", replace: true, noSchool: true, blocks: [
+  ]},
 ];
