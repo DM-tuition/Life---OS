@@ -2272,4 +2272,25 @@ export const VAULT_PLAN = [
   ]},
   { key: "mx-2027-01-29", kind: "plan", date: "2027-01-29", replace: true, noSchool: true, blocks: [
   ]},
+
+  // ── Sunday planner, 13 Dec: week of Mon 14 Dec (Week A), the last of term. Dan, 12 Dec: "gym + chill"
+  // week, gym 100% back, no hard training. Term ends Thu 17, 12:20. Bahamas from Sat 19 (dates his best guess).
+  { key: "wp-2026-12-14", kind: "plan", date: "2026-12-14", replace: true, blocks: [
+    { t: 9, e: 10, label: "P1 study: interview debrief", cat: "Revision", note: "Both panels, every question and hint, into Interview Problems Compiled while you still remember them. It's the one thing that decays." },
+    { t: 15.75, e: 17 + 5/60, label: "Gym A (upper)", cat: "Gym", note: "Back to normal loads; log it in Hevy." },
+  ]},
+  { key: "wp-2026-12-15", kind: "plan", date: "2026-12-15", replace: true, blocks: [
+    { t: 14.5, e: 16, label: "Library: A-level homework", cat: "Revision", note: "Light. Clear anything due before the holiday." },
+    { t: 16.25, e: 17, label: "Pool + sauna", cat: "Sport", note: "Rest day." },
+  ]},
+  { key: "wp-2026-12-16", kind: "plan", date: "2026-12-16", replace: true, blocks: [
+    { t: 15.75, e: 17.25, label: "Gym B (lower + pull)", cat: "Gym" },
+  ]},
+  { key: "wp-2026-12-17", kind: "plan", date: "2026-12-17", replace: true, blocks: [
+    { t: 7.5, e: 8.5, label: "Swim 1 km", cat: "Sport", note: "Last day of term: school ends 12:20. The afternoon is free." },
+  ]},
+  { key: "wp-2026-12-18", kind: "plan", date: "2026-12-18", replace: true, blocks: [
+    { t: 11, e: 12, label: "Gym skills (no legs)", cat: "Gym", note: "First day of the holidays." },
+    { t: 16, e: 17, label: "Pack for the Bahamas", cat: "Other", note: "Assuming you fly Sat 19 (your best guess). Passport, adapters, charger, gym kit." },
+  ]},
 ];
