@@ -2325,4 +2325,12 @@ export const VAULT_PLAN = [
     text: "Training framework with Claude: gym + Ironman swim/bike/run in one weekly plan, starting after Christmas" },
   { key: "td-mocks-revision-plan", kind: "todo", due: "2026-12-18", star: true, list: "big",
     text: "Mocks (from Tue 19 Jan): revision plan per paper, starting the days after Christmas" },
+  // --- 14 Dec 2026 · Dan: "It's not Bahamas it's Gran Canaria." Same dates (19–24 Dec, still his best guess).
+  { key: "hol-fix-bahamas-dec26", kind: "holiday-remove", target: "hol-bahamas-dec26" },
+  { key: "hol-grancanaria-dec26", kind: "holiday", type: "away",
+    start: "2026-12-19", end: "2026-12-24", label: "Gran Canaria" },
+  { key: "wp2-2026-12-18", kind: "plan", date: "2026-12-18", replace: true, blocks: [
+    { t: 11, e: 12, label: "Gym skills (no legs)", cat: "Gym", note: "First day of the holidays." },
+    { t: 16, e: 17, label: "Pack for Gran Canaria", cat: "Other", note: "Assuming you fly Sat 19 (your best guess). Passport, GHIC card, UK-to-EU plug adapter (two-pin), charger, gym kit, some euros." },
+  ]},
 ];
