@@ -2333,4 +2333,39 @@ export const VAULT_PLAN = [
     { t: 11, e: 12, label: "Gym skills (no legs)", cat: "Gym", note: "First day of the holidays." },
     { t: 16, e: 17, label: "Pack for Gran Canaria", cat: "Other", note: "Assuming you fly Sat 19 (your best guess). Passport, GHIC card, UK-to-EU plug adapter (two-pin), charger, gym kit, some euros." },
   ]},
+  // --- 14 Dec 2026 · Garmin export #2 (data runs to the night of 25 Nov; the watch logged nothing after 26 Nov).
+  { key: "sl-2026-11-09", kind: "sleep", date: "2026-11-09", bed: "00:18", wake: "06:27", hours: 6.13, score: 69 },
+  { key: "sl-2026-11-10", kind: "sleep", date: "2026-11-10", bed: "00:30", wake: "07:34", hours: 6.62, score: 69 },
+  { key: "sl-2026-11-11", kind: "sleep", date: "2026-11-11", bed: "00:26", wake: "07:30", hours: 7.03, score: 77 },
+  { key: "sl-2026-11-12", kind: "sleep", date: "2026-11-12", bed: "00:09", wake: "06:50", hours: 6.62, score: 64 },
+  { key: "sl-2026-11-13", kind: "sleep", date: "2026-11-13", bed: "00:21", wake: "07:15", hours: 6.87, score: 71 },
+  { key: "sl-2026-11-14", kind: "sleep", date: "2026-11-14", bed: "00:39", wake: "07:45", hours: 6.98, score: 72 },
+  { key: "sl-2026-11-15", kind: "sleep", date: "2026-11-15", bed: "00:38", wake: "08:00", hours: 7.28, score: 67 },
+  { key: "sl-2026-11-16", kind: "sleep", date: "2026-11-16", bed: "20:54", wake: "06:44", hours: 9.47, score: 84 },
+  { key: "hl-bed23-2026-11-15", kind: "habitLog", date: "2026-11-15", habits: { bed: true } },  // asleep 20:54 (Garmin)
+  { key: "sl-2026-11-17", kind: "sleep", date: "2026-11-17", bed: "23:58", wake: "07:06", hours: 6.17, score: 53 },
+  { key: "sl-2026-11-18", kind: "sleep", date: "2026-11-18", bed: "23:22", wake: "06:56", hours: 7.35, score: 75 },
+  { key: "sl-2026-11-19", kind: "sleep", date: "2026-11-19", bed: "21:22", wake: "06:47", hours: 8.57, score: 77 },
+  { key: "hl-bed23-2026-11-18", kind: "habitLog", date: "2026-11-18", habits: { bed: true } },  // asleep 21:22 (Garmin)
+  { key: "sl-2026-11-20", kind: "sleep", date: "2026-11-20", bed: "00:30", wake: "07:00", hours: 6.25, score: 65 },
+  { key: "sl-2026-11-21", kind: "sleep", date: "2026-11-21", bed: "23:42", wake: "05:26", hours: 5.3, score: 57 },
+  { key: "hl-bed23-2026-11-20", kind: "habitLog", date: "2026-11-20", habits: { bed: true } },  // asleep 23:42 (Garmin)
+  { key: "sl-2026-11-22", kind: "sleep", date: "2026-11-22", bed: "23:05", wake: "08:15", hours: 9.1, score: 89 },
+  { key: "hl-bed23-2026-11-21", kind: "habitLog", date: "2026-11-21", habits: { bed: true } },  // asleep 23:05 (Garmin)
+  { key: "sl-2026-11-23", kind: "sleep", date: "2026-11-23", bed: "01:07", wake: "07:12", hours: 6.03, score: 69 },
+  { key: "sl-2026-11-24", kind: "sleep", date: "2026-11-24", bed: "23:46", wake: "06:48", hours: 6.85, score: 63 },
+  { key: "sl-2026-11-25", kind: "sleep", date: "2026-11-25", bed: "00:09", wake: "06:07", hours: 4.18, score: 29 },
+  { key: "sl-2026-11-26", kind: "sleep", date: "2026-11-26", bed: "22:30", wake: "06:39", hours: 8.0, score: 67 },
+  { key: "hl-bed23-2026-11-25", kind: "habitLog", date: "2026-11-25", habits: { bed: true } },  // asleep 22:30 (Garmin)
+  { key: "wo-g-25054954862", kind: "workout", date: "2026-11-11", t: 15.27, e: 16.73, cat: "Gym", label: "Gym", note: "Garmin: 15:16, 88 min, avg HR 107" },
+  { key: "wo-g-25054849771", kind: "workout", date: "2026-11-12", t: 8.4, e: 8.72, cat: "Sport", label: "Swim 250 m", note: "Garmin: 08:24, 18 min, avg HR 108" },
+  { key: "wo-g-25075403094", kind: "workout", date: "2026-11-14", t: 12.03, e: 12.55, cat: "Sport", label: "Swim 1100 m", note: "Garmin: 12:02, 31 min, avg HR 133" },
+  { key: "wo-g-25088947533", kind: "workout", date: "2026-11-15", t: 14.55, e: 15.9, cat: "Gym", label: "Cardio", note: "Garmin: 14:33, 81 min, avg HR 122" },
+  { key: "wo-g-25146134938", kind: "workout", date: "2026-11-16", t: 16.05, e: 17.07, cat: "Gym", label: "Gym", note: "Garmin: 16:03, 61 min, avg HR 109" },
+  { key: "wo-g-25146135167", kind: "workout", date: "2026-11-16", t: 17.7, e: 17.78, cat: "Sport", label: "Swim 250 m", note: "Garmin: 17:42, 5 min, avg HR 142" },
+  { key: "wo-g-25146135605", kind: "workout", date: "2026-11-18", t: 16.28, e: 16.38, cat: "Sport", label: "Swim 275 m", note: "Garmin: 16:17, 6 min, avg HR 146" },
+  { key: "wo-g-25146135880", kind: "workout", date: "2026-11-19", t: 7.97, e: 8.4, cat: "Sport", label: "Swim 1000 m", note: "Garmin: 07:58, 26 min, avg HR 115" },
+  { key: "wo-g-25146136220", kind: "workout", date: "2026-11-20", t: 15.05, e: 16.02, cat: "Gym", label: "Gym", note: "Garmin: 15:03, 59 min, avg HR 102" },
+  { key: "wo-g-25174221950", kind: "workout", date: "2026-11-23", t: 15.15, e: 16.15, cat: "Gym", label: "Gym", note: "Garmin: 15:09, 60 min, avg HR 113" },
+  { key: "wo-g-25174686349", kind: "workout", date: "2026-11-23", t: 16.73, e: 16.82, cat: "Sport", label: "Swim 275 m", note: "Garmin: 16:44, 5 min, avg HR 142" },
 ];
