@@ -2395,4 +2395,7 @@ export const VAULT_PLAN = [
   { key: "rm-1215-td-email-deck-cammack", kind: "todo-remove", target: "td-email-deck-cammack" },
   { key: "td-life-audit", kind: "todo", list: "big",
     text: "Life Audit: answer the 130 questions (10–20 a sitting; Gran Canaria / Christmas job) — Life Audit 2026-12.md" },
+  // --- appended 2026-12-15 · Christmas gifts (Dan: "I kind of need to order it all before Friday")
+  { key: "td-xmas-gifts-2026", kind: "todo", list: "big", due: "2026-12-17", star: true,
+    text: "Christmas gifts: order everyone's by Thu 17 Dec (away 19–24). Next-day delivery or click & collect, so nothing lands while you're away" },
 ];
