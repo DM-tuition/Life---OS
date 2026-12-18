@@ -3,6 +3,13 @@ import React, { useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
 import LifeOS from "./LifeOS.jsx";
 import { onRemoteChange } from "./artifact-sync.js";
+import { ICON_PNG } from "./icon.js";
+
+// Installed as a desktop app (Claude desktop → Install as app): give it the Life OS icon.
+(async () => { try {
+  const d = window.claude && window.claude.use ? await window.claude.use("desktop") : null;
+  if (d && d.app && d.app.dock) await d.app.dock.setIcon(ICON_PNG);
+} catch {} })();
 
 // When another device (or Claude) changes the data, remount the app so it re-reads storage —
 // only when idle for 20 s or on returning to the page, never mid-gesture.

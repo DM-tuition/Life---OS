@@ -12,7 +12,7 @@ Live: https://claude.ai/artifact/BLCfA11U6Hp3Jae1mX91HL · slug `53a9b3df-d080-4
   (the artifact frame ignores `window.confirm`).
 - Backup copies to the clipboard (downloads are blocked); restore from file still works.
 - No auto-update fetch; remote data changes remount the app when idle (`main.jsx`).
-- db rules: owner-only read and write.
+- db rules: owner-only read and write. `desktop` declared: an installed desktop app gets `icon.png` via `dock.setIcon` (main.jsx).
 
 ## Rebuild and publish
 Copy `artifact/src/*`, `index.html` and `vite.config.js` over a scratch copy of the repo root
