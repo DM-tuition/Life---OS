@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;width:1200px;height:630px;background:#0B0C10;font-family:Inter,sans-serif;color:#ECEDF0;overflow:hidden;position:relative}
+.glow{position:absolute;right:-120px;top:-160px;width:760px;height:760px;background:radial-gradient(closest-side,rgba(51,195,208,.20),transparent);}
+.left{position:absolute;left:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:520px}
+.mark{width:96px;height:96px;margin-bottom:34px}
+h1{font-size:104px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:0}
+p{font-size:28px;color:#9AA0AC;margin:22px 0 0;line-height:1.35;font-weight:500}
+.chips{display:flex;gap:10px;margin-top:34px}.chip{font-size:18px;font-weight:600;padding:9px 16px;border-radius:999px;background:#14161C;border:1px solid #252833}
+.phone{position:absolute;right:90px;top:62px;width:420px;height:620px;background:#14161C;border:1px solid #252833;border-radius:40px;padding:30px 26px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.hd{display:flex;justify-content:space-between;align-items:baseline}.hd b{font-size:26px;letter-spacing:-.02em}.hd span{color:#33C3D0;font-weight:700;font-size:15px}
+.tl{position:relative;margin-top:22px;height:440px}
+.hr{position:absolute;left:0;right:0;border-top:1px solid #1C1F27;font-size:12px;color:#5E6470}
+.hr i{position:absolute;top:-8px;left:0;font-style:normal}
+.blk{position:absolute;left:52px;right:0;border-radius:10px;padding:8px 12px;font-size:15px;font-weight:600}
+.now{position:absolute;left:40px;right:0;border-top:2px solid #EF5A52}.now:before{content:"";position:absolute;left:-5px;top:-6px;width:10px;height:10px;border-radius:50%;background:#EF5A52}
+</style></head><body>
+<div class="glow"></div>
+<div class="left">
+ <img class="mark" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMxNDE2MUMiLz48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjYzIiBoZWlnaHQ9IjYzIiByeD0iMTQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjUyODMzIi8+PHJlY3QgeD0iMTQiIHk9IjEzIiB3aWR0aD0iNCIgaGVpZ2h0PSIzOCIgcng9IjIiIGZpbGw9IiMyNTI4MzMiLz48cmVjdCB4PSIyMyIgeT0iMTMiIHdpZHRoPSIyNyIgaGVpZ2h0PSI5IiByeD0iMyIgZmlsbD0iIzMzQzNEMCIvPjxyZWN0IHg9IjIzIiB5PSIyNiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjciIHJ4PSIzIiBmaWxsPSIjRjJDMjMwIi8+PHJlY3QgeD0iMjMiIHk9IjM3IiB3aWR0aD0iMjMiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOTE3MUUwIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSIyOS41IiByPSI0IiBmaWxsPSIjRUNFREYwIi8+PC9zdmc+Cg==">
+ <h1>Life OS</h1>
+ <p>Your day, your week, your habits and every deadline, in one place.</p>
+ <div class="chips"><span class="chip" style="color:#33C3D0">Today</span><span class="chip" style="color:#F2C230">Week</span><span class="chip" style="color:#E8609F">Habits</span><span class="chip" style="color:#3FBF6A">To do</span></div>
+</div>
+<div class="phone">
+ <div class="hd"><b>Today</b><span>34 days · mocks</span></div>
+ <div class="tl" id="tl"></div>
+</div>
+<script>
+const tl=document.getElementById('tl'),P=64,s=7;
+for(let h=7;h<=13;h++)tl.insertAdjacentHTML('beforeend',`<div class="hr" style="top:${(h-s)*P}px"><i>${String(h).padStart(2,'0')}:00</i></div>`);
+[[7.25,8,'#5CCFEA','Gym · upper'],[8.25,9.75,'#33C3D0','Maths revision'],[10,10.75,'#F2C230','Physics paper'],[11,12.5,'#9171E0','Further maths · deep work'],[12.75,13.5,'#3FBF6A','Lunch + walk']]
+.forEach(([a,b,c,l])=>tl.insertAdjacentHTML('beforeend',`<div class="blk" style="top:${(a-s)*P}px;height:${(b-a)*P-4}px;background:${c}26;color:${c};border-left:4px solid ${c}">${l}</div>`));
+tl.insertAdjacentHTML('beforeend',`<div class="now" style="top:${(9.1-s)*P}px"></div>`);
+</script></body></html>
