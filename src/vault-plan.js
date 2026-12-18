@@ -2696,4 +2696,21 @@ export const VAULT_PLAN = [
     { t: 11, e: 12, label: "Gym skills (no legs)", cat: "Gym", note: "Mocks done." },
     { t: 12.5, e: 24, label: "Chill", cat: "Other", note: "Free time. Phone out of the room from 22:30." },
   ]},
+
+  // --- appended 2026-12-18 · Dan's booking confirmation (Jet2): Gran Canaria dates now CONFIRMED.
+  // LS995 Sat 19 Dec MAN 10:30 → LPA 15:10 · LS996 Thu 24 Dec LPA 16:10 → MAN 20:50 (Canaries = UK time in winter).
+  { key: "ev-flight-ls995-19dec", kind: "event", date: "2026-12-19", text: "✈️ LS995 Manchester 10:30 → Las Palmas 15:10" },
+  { key: "ev-flight-ls996-24dec", kind: "event", date: "2026-12-24", text: "✈️ LS996 Las Palmas 16:10 → Manchester 20:50" },
+  { key: "kd-flight-gran-canaria", kind: "keyDate", name: "✈️ Gran Canaria", date: "2026-12-19" },
+  { key: "wp5-2026-12-19", kind: "plan", date: "2026-12-19", replace: true, blocks: [
+    { t: 7.75, e: 8.5, label: "To Manchester Airport", cat: "Other", note: "Be at the airport by 08:30 (2h before). Passport, GHIC, charger." },
+    { t: 10.5, e: 15 + 10/60, label: "✈️ LS995 MAN → Las Palmas", cat: "Other", note: "Departs 10:30, lands 15:10 (same clock as the UK)." },
+    { t: 15.5, e: 22, label: "Gran Canaria", cat: "Other" },
+  ]},
+  { key: "wp5-2026-12-24", kind: "plan", date: "2026-12-24", replace: true, blocks: [
+    { t: 8.5, e: 9.5, label: "Morning swim / workout", cat: "Sport", note: "Optional." },
+    { t: 10, e: 13.5, label: "Gran Canaria: last morning", cat: "Other", note: "At the airport by 14:10." },
+    { t: 16 + 10/60, e: 20 + 50/60, label: "✈️ LS996 Las Palmas → MAN", cat: "Other", note: "Departs 16:10, lands 20:50." },
+    { t: 21.25, e: 23.5, label: "Home · Christmas Eve", cat: "Other" },
+  ]},
 ];
