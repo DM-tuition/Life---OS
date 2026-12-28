@@ -2988,4 +2988,5 @@ export const VAULT_PLAN = [
   { key: "hl-2026-12-27-bs", kind: "habitLog", date: "2026-12-27", bad: { bs: true }, habits: {} },
   { key: "hl-2026-12-28", kind: "habitLog", date: "2026-12-28", habits: { exercise: true } },
   { key: "wo-2026-12-28-gym", kind: "workout", date: "2026-12-28", t: 14, e: 15, cat: "Gym", label: "Gym", note: "Dan's check-in, 28 Dec. Time not given, placed at 14:00" },
+  { key: "td-room-reset", kind: "todo", star: true, list: "big", text: "Get the house working: clean the room, sort all my stuff, get printing sorted (the tip is why home is unproductive)" },
 ];
