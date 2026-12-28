@@ -2983,4 +2983,8 @@ export const VAULT_PLAN = [
   { key: "wo-g-25416322876", kind: "workout", date: "2026-12-16", t: 16.25, e: 17.5, cat: "Gym", label: "Gym", note: "Garmin: 16:15, 74 min, avg HR 119" },
   { key: "wo-g-25421889953", kind: "workout", date: "2026-12-17", t: 8.77, e: 8.87, cat: "Sport", label: "Swim 275 m", note: "Garmin: 08:46, 6 min, avg HR 150" },
   { key: "wo-g-25433479310", kind: "workout", date: "2026-12-18", t: 11.73, e: 12.53, cat: "Gym", label: "Gym", note: "Garmin: 11:44, 48 min, avg HR 118" },
+  { key: "hl-2026-12-26", kind: "habitLog", date: "2026-12-26", bad: { bs: true }, habits: {}, known: ["bed","eatwell","exercise","screen","library"] },
+  { key: "hl-2026-12-27", kind: "habitLog", date: "2026-12-27", bad: { bs: true }, habits: {}, known: ["bed","eatwell","exercise","screen","library"] },
+  { key: "hl-2026-12-28", kind: "habitLog", date: "2026-12-28", habits: { exercise: true }, known: ["exercise"] },
+  { key: "td-room-reset", kind: "todo", star: true, list: "big", text: "Get the house working: clean the room, sort all my stuff, get printing sorted (the tip is why home is unproductive)" },
 ];
