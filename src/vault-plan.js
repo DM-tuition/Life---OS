@@ -3053,4 +3053,7 @@ export const VAULT_PLAN = [
     { t: 19.5, e: 22.75, label: "Chill", cat: "Other" },
     { t: 23, e: 24, label: "Bed 23:00", cat: "Sleep" },
   ]},
+  // 2026-12-29: chess premium free trial, cancel before it bills on 5 Jan
+  { key: "td-cancel-chess-trial", kind: "todo", list: "big", due: "2027-01-03", star: true, text: "🚨 CANCEL chess premium free trial: bills ~£60 on Tue 5 Jan" },
+  { key: "kd-chess-trial-bills", kind: "keyDate", name: "🚨 Chess trial bills (cancel first)", date: "2027-01-05" },
 ];
